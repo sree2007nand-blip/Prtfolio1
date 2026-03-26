@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sreenand | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #0f172a;
+    color: white;
+}
+
+/* Header */
+header {
+    background: #020617;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    color: #38bdf8;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* Hero */
+.hero {
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+}
+
+.hero h1 {
+    font-size: 3rem;
+}
+
+.hero span {
+    color: #38bdf8;
+}
+
+.hero p {
+    margin-top: 10px;
+    font-size: 1.2rem;
+}
+
+.btn {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #38bdf8;
+    color: black;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* Sections */
+section {
+    padding: 60px 50px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #38bdf8;
+}
+
+/* Skills & Projects */
+.skills, .projects {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 10px;
+    width: 220px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Contact */
+form input, form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    border: none;
+    border-radius: 5px;
+}
+
+form textarea {
+    height: 100px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #020617;
+}
+
+a {
+    color: #38bdf8;
+    text-decoration: none;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Header -->
+<header>
+    <h2>Sreenand</h2>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- Hero -->
+<div class="hero">
+    <h1>Hello, I'm <span>Sreenand</span></h1>
+    <p>Computer Science Student</p>
+    <button class="btn" onclick="scrollToSection('about')">Know More</button>
+</div>
+
+<!-- About -->
+<section id="about">
+    <h2>About Me</h2>
+    <p style="text-align:center; max-width:600px; margin:auto;">
+        I am a first year computer science student passionate about learning web development 
+        and programming. I enjoy building simple and useful applications.
+    </p>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+        <div class="card">HTML</div>
+        <div class="card">CSS</div>
+        <div class="card">JavaScript</div>
+        <div class="card">Python</div>
+    </div>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+
+        <!-- Project 1 -->
+        <div class="card">
+            <h3>School Bus Tracker</h3>
+            <p>Real-time bus tracking system for students.</p>
+            <br>
+            <a href="https://smartbuscollege.lovable.app/" target="_blank">View Project</a>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="card">
+            <h3>Simple Calculator</h3>
+            <p>A basic calculator built using HTML, CSS, and JavaScript.</p>
+            <br>
+            <a href="https://sree2007nand-blip.github.io/Calculator-/" target="_blank">View Project</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+    <h2>Contact Me</h2>
+    <div style="text-align:center; max-width:600px; margin:auto;">
+        
+        <p><strong>Email:</strong> 
+        <a href="mailto:sree2007nand@gmail.com">sree2007nand@gmail.com</a></p>
+
+        <p><strong>GitHub:</strong> 
+        <a href="https://share.google/LcwTOfyf1RdszB15x" target="_blank">
+        View My GitHub</a></p>
+
+        <p><strong>LinkedIn:</strong> 
+        <a href="https://www.linkedin.com/in/sreenand-maneendran-6a19a6379" target="_blank">
+        View My LinkedIn</a></p>
+
+        <br>
+
+        <form onsubmit="sendMessage(event)">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button class="btn">Send Message</button>
+        </form>
+
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 Sreenand Maneendran</p>
+</footer>
+
+<!-- Script -->
+<script>
+function scrollToSection(id) {
+    document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+}
+
+function sendMessage(event) {
+    event.preventDefault();
+    alert("Message sent! (Demo only)");
+}
+</script>
+
+</body>
+</html>
